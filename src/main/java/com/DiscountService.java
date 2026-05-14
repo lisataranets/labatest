@@ -5,7 +5,7 @@ import com.DiscountCalculator;
 import com.PriceFormatter;
 
 public class DiscountService {
-
+    //изменение
     private final UserValidator userValidator;
     private final DiscountCalculator discountCalculator;
     private final PriceFormatter priceFormatter;
